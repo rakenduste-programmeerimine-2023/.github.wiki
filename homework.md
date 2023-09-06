@@ -2,7 +2,7 @@
 
 ## Tunnis läbitud teemad
 
-Soovituslik on kasutada `Discordi` jooksvate küsimuste lahendamisel. Projekti tegemise faasis on Discordi kasutamine kohustuslik (kirjalikud standupid).
+Soovituslik on kasutada `Discordi` jooksvate küsimuste lahendamisel. Projekti tegemise faasis on Discordi kasutamine kohustuslik (kirjalikud standupid). Kindlasti panna täisnimi, sest vastasel juhul arvan, et see on keegi võõras, kes ei tea, et tuleb panna täisnimi 🙂
 
 Soovituslikult soovituslik käia kaasas ainega, sest võib juhtuda, et kuu aja pärast tundub kõik olevat nagu raketiteadus ja siis hakkab vaevu järgi jõudmise mäng, ja igas muus aines lähevad ka asjad raskemaks 🙂
 
