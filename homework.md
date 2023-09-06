@@ -21,8 +21,45 @@ Teha `GitHub`is endale aine repo, kuhu hakata tunnitööd/kodutööd pushima. Se
 
 Mis on `NPM`?
 
+Rääkisime, miks lihtsalt package-te allalaadimine ei ole hea mõte ja kuidas võib igasuguseid üleliigseid asju saada, et parem minimaliseerida seda, mida vaja 🙂
+
+Github - 
+Lõime enda repo, kloonisime, ja tegime
+
+```
+git add .
+git commit -m "informatiivne commit message, et pärast on täpselt aru saada, et mis muudetud on"
+git push
+```
+
+Kellel sellega tekkis probleeme, siis https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls
+macOSiga sain lahendatud installides endale https://github.com/git-ecosystem/git-credential-manager/blob/release/docs/install.md
+
 ## Kodutöö
 
-Vaadata: https://www.youtube.com/watch?v=8aGhZQkoFbQ
+1. Kindlasti proovivge üle ja lahendage võimalikud probleemid Githubiga
+2. Enne järgmist muudatuse tegemist kirjutage `git pull`, et tõmmata alla kõik võimalikud muudatused, mis võisid vahepeal toimuda
+3. Seejärel uuesti magic combo:
+
+```
+git add .
+git commit -m "informatiivne commit message, et pärast täpselt aru saada, et mis muudetud on"
+git push
+```
+4. Kes ei jõudnud, siis teha ka enda funktsioon `index.js` faili, et mis võtab sisse muutuja (meie näite puhul nime) ja `tagastab` selle. Eraldi välja printida funktsiooni tagastus kasutades `console.log`-i 🙂 Kui väljendan end ebaselgelt, küsige `Discordis` üle 🙂
+
+5. Lisage oma projekti kausta ka uuesti siis näiteks `lessons` ja `homework` kaustad, neid saab üles pushida siis, kui neil on sisu olemas, ehk tunnitöö kaust tekib sinna kui see index fail näiteks on olemas ja kodutööga samamoodi 🙂
+
+6. Kui veel see esialgne repo ülesseadmine küsimusi tekitav, siis tekitage mitu repot ja testige ja kustutage ära 🙂 võite proovida koos ja ilma README failita, et läbi teha erinevaid variante.
+
+7. Javascripti kohta vaadata: [What the heck is the event loop anyway? | Philip Roberts | JSConf EU](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
+
+8. Vabatahtlikud vaatamised:
+* [Asynchrony: Under the Hood - Shelley Vohr - JSConf EU](https://www.youtube.com/watch?v=SrNQS8J67zc)
+* [Franziska Hinkelmann: JavaScript engines - how do they even? | JSConf EU](https://www.youtube.com/watch?v=p-iiEDtpy6I)
 
 **👉 Tähtaeg 13.09.2023**
+
+## Järgmine tund
+
+Lähme edasi juba rohkem JS-iga, värskendame HTMLi mälu, installime ka Reacti, proovime lihtsamaid asju ja tunnis lahendame erinevaid ülesandeid 🙂
