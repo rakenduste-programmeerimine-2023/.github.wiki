@@ -1,3 +1,34 @@
+# 13.09.2022
+
+## Tunnis läbitud teemad
+
+Käisime peamiselt läbi basic JS-i iseärasused, mida meil võib vaja minna Reactiga töötades, ülesanded ja lahendused leiab: [lessons/13-09.2023/basics.js](https://github.com/rakenduste-programmeerimine-2023/lessons/blob/main/13-09-2023/basics.js).
+
+Tutvusime [Create React App-iga](https://create-react-app.dev/) ja tekitasime endale projekti tänase tunni kausta, näidis: [lessons/13-09-2023/ideal-potato](https://github.com/rakenduste-programmeerimine-2023/lessons/tree/main/13-09-2023/ideal-potato)
+
+Seejärel selgitasin, miks on vaja kõiki neid faile ja tutvusime `package.json` vajalikkusega. Tunni lõpus sai ka käivitatud scriptist (saab vaadata `README.md`-st õpetust) ja sai näidatud hot reloadi, kuidas automaatselt leht uueneb, kui muudatusi teha.
+
+## Kodutöö
+
+1. Tutvuda uuesti tunni ajal omandatud ülesannetega ja koduste tööde kaustas võib teha sama `basics.js`, kus proovite läbi funktsioonid, arrow funktsioonid, shorthand arrow funktsioonid, string literals, object literals, spread syntax, map/filter + proovige läbi ka reduce funktsioon. 
+
+2. Lisaks: 
+* Näidata läbi näidete `==` ja `===` erinevusi
+* Mis on `async/await` ja kuidas kasutada
+* Mis on `Promise`-d ja kuidas kasutada
+
+Räägime ka nendest täpsemalt järgmises tunnis, on vaja, et te enne need läbite iseseisvalt 🙂
+
+3. Luua uus CRA kodutööde alla ja muuta `projekti-nimi/src/App.js` sisu ja teha sinna lihtne lehekülg, kus oleks:
+* Teie nimi ekraani keskel
+* Teie nime all list huvidest, mida te soovite selles aines omandada ja mis teid huvitab
+* Kontaktvorm (3 input fieldi omal vabal valikul) ja ka submit nupp
+* Näiteks Call To Action nupp kõige all
+
+Funktsionaalsuseid nendel asjadel ei ole vaja, pigem HTML-i meeldetuletus 🙂
+
+**👉 Tähtaeg 20.09.2023**
+
 # 06.09.2022
 
 ## Tunnis läbitud teemad
