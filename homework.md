@@ -21,7 +21,7 @@ Räägime ka nendest täpsemalt järgmises tunnis, on vaja, et te enne need läb
 
 3. Luua uus CRA kodutööde alla ja muuta `projekti-nimi/src/App.js` sisu ja teha sinna lihtne lehekülg, kus oleks:
 * Teie nimi ekraani keskel
-* Teie nime all list huvidest, mida te soovite selles aines omandada ja mis teid huvitab
+* Teie nime all list vähemalt 12-st huvist (võivad olla huvid aine kohta, enda elu kohta - vaba valik)
 * Kontaktvorm (3 input fieldi omal vabal valikul) ja ka submit nupp
 * Näiteks Call To Action nupp kõige all
 
