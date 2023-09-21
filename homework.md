@@ -1,3 +1,77 @@
+# 20.09.2022
+
+## Tunnis läbitud teemad
+
+Alustuseks lõime uue repo enda Githubis Reacti jaoks ilma README failita ja siis lõime CRA-ga eraldi folderisse (mitte meie rakenduste programmeerimise alla). Pärast määrasime CRA projekti kaustas remote origin urli ja pushisime üles kõik, et oleks näha teie repos kõiki CRA faile 🙂
+
+Pärast seda installisime `dev-dependencina` `gh-pages`, et võimaldada Reacti failide deploymist ja kasutada `Github Pages` funktsionaalsust, et kuvada builditud versiooni meie äpist. Info package.json täiendamiseks on siin: https://github.com/gitname/react-gh-pages
+
+Tegime ka deploy, nägime, et tekkis gh-pages branch meie reposse ja suunasime Github Page settingutest sellele branchile ja saime näha deployitud Reacti lehte. Edaspidi võib ka vajadusel hostida oma Reacti buildi ka seal, kui muud alternatiivi ei ole.
+
+Paigaldasime `VSCode` extensionitest:
+
+* `Prettier code formatteri` (blue checkmark, Prettier), et ei peaks hakkama käsitsi formattima koodi. Määrasime default formatteriks, VS Code settingutest panime ka linnukese "Format on Save". 
+
+`.prettierrc` sisu kirjutasime üle järgnevaga:
+```
+{
+  "semi": false,
+  "tabWidth": 2,
+  "printWidth": 80,
+  "singleQuote": false,
+  "jsxSingleQuote": false,
+  "bracketSpacing": true,
+  "bracketSameLine": false,
+  "trailingComma": "none",
+  "arrowParens": "avoid",
+  "singleAttributePerLine": true
+}
+```
+
+* `Quokka` (blue checkmark, Wallaby.js), millega on võimalik jooksvalt JS faile muutes näha outputi IDE-s. 
+* `ES7+ React/Redux/React-Native snippets` (dsznajder)
+* `Auto Import` (steoates)
+* `Path Intellisense` (blue checkmark, Christian Kohler). 
+
+Paralleelselt töötasime ja kordasime basic JS teemasid, tõenäoliselt suuremas mahus viimast korda. 
+
+Läbitud teemad: 
+* IIFE
+* == ja === erinevus
+* '1' stringi numbriks muutmise viisid
+* Kahe muutuja väärtuste vahetamine
+* Promisid ja async/await lühitutvustus
+* Array deconstructing
+* Object deconstructing
+* Üherealine safeguard return, kui miski vajalik puudu
+
+Läitud teemad: [quokka.js](https://github.com/rakenduste-programmeerimine-2023/lessons/blob/main/20-09-2023/quokka.js) ja [promises.js](https://github.com/rakenduste-programmeerimine-2023/lessons/blob/main/20-09-2023/promises.js)
+
+Minu CRA projekti näide asub: https://github.com/rakenduste-programmeerimine-2023/ideal-potato/
+
+20-09-2023 tunni tehtud muudatused on näha siin: https://github.com/rakenduste-programmeerimine-2023/ideal-potato/commit/e719827e43b7199d35557201545d37c9c66bac54
+
+
+## Kodutöö
+* Kui te olete eelmise tundide asju vahele jätnud või ei ole järgi jõudnud tunnis läbitud asjadega ja kodutöödega, siis soovitan soojalt järgmiseks korraks kõik ära teha. Kui tunnis tekivad küsimused, mida me juba oleme läbinud kas tunnis või on olnud ülesanne kodutööna ära teha, siis see jääb teie vastutusele ise järgi jõuda. Iga tund ma eeldan, et olete kõik seni ära teinud ja kõik on arusaadav, kui ei ole arusaadav võite alati `Discord`is `#homework` kanalil üle küsida 🙂
+
+* Kellel ei ole korda tehtud kaustad oma rakenduste programmeerimise kaustas, siis olge head ja tehke seda kohe 🙂
+
+Näiteks: `rakenduste programmeerimise` kaust, seal all võiksid olla `homework` ja `lessons` eraldi kaustad ja nende mõlema all võiksid olla tundide põhjal eraldi kaustad (näiteks: [rakenduste-programmeerimine-2023/lessons](https://github.com/rakenduste-programmeerimine-2023/lessons)), mis sisaldavad kõiki faile, mida te nendes tundides tegite. Peamine eesmärk on selles, et kui eksamil tekib küsimus teie aine läbimise suhtes, et siis teil oleks korrektselt ette näidata, et mis teil on tehtud ja millal. Teine eesmärk on see, et kui hakkate tegema projekti, et siis teil ka endal parem järgi vaadata, et mis tundidel, mida me tegime ja kust vaadata korrektselt 🙂
+
+* Vaadata üle kõik basic JS-i teemad, et kindel olla, et midagi ei jäänud arusaamatuks
+* Kirjutada eraldi `README.md` faili `homework/20-09-2023` kausta, et mida tähendavad kõik `.prettierrc` faili conf settingud
+* Kirjutada eraldi `README.md` faili `lessons/20-09-2023` kausta, et suunata edasi oma CRA projekti reposse (näiteks: [rakenduste-programmeerimine-2023/lessons/20-09-2023/README.md](https://github.com/rakenduste-programmeerimine-2023/lessons/blob/main/20-09-2023/README.md)), et oleks näha, et te tegite tunnitööd ja tunnitöö raames arendasite teist repot.
+
+CRA loodud projektiga:
+* Lisada `Maths` komponenti `state`-i muutmiseks `+1` `+10` `+100` ja `-1` `-10` `-100` nupud ning kontrollida, kas töötab
+* Uurida, miks `setCount(count + 1)` kasutamisega võib tekkida probleeme
+* Võtta eelmise kodutöö jooksul valminud HTML fail, mida te tegite ning luua uus komponent ja liigutada HTML sisu komponendi sisse. Vajadusel kolige ka CSS ümber (looge CSS fail) ning lisage ka HTML-ile juurde klassid jms. Kuvage ka `App.js` -is oma komponent enne kolme `<Maths />` komponenti
+* Luua enda vabal valikul uus komponent, mille funktsionaals määrake ise, aga peab kasutama `useState` -i. Uus komponent võtab vastu vähemalt 4 propsi ning kasutage kindlasti react arrow funktsiooni parameetrites object decontructionit, et vastu võtta propsid - kui miski on arusaamatu, küsige üle 🙂 Kuvage ka `App.js`-is oma komponent enne kolme `<Maths />` komponenti
+
+**👉 Tähtaeg 27.09.2023**
+
+
 # 13.09.2022
 
 ## Tunnis läbitud teemad
