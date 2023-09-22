@@ -66,7 +66,7 @@ Näiteks: `rakenduste programmeerimise` kaust, seal all võiksid olla `homework`
 CRA loodud projektiga:
 * Lisada `Maths` komponenti `state`-i muutmiseks `+1` `+10` `+100` ja `-1` `-10` `-100` nupud ning kontrollida, kas töötab
 * Uurida, miks `setCount(count + 1)` kasutamisega võib tekkida probleeme
-* Võtta eelmise kodutöö jooksul tehtud nimi + meeldivused + form + call to action ja tehke sellest komponent, võimalusel võite ka lisada propse sinna endal vabal valikul 🙂 Kuvage ka `App.js` -is oma komponent enne kolme `<Maths />` komponenti
+* Võtta eelmise kodutöö jooksul tehtud nimi + meeldivused + form + call to action ja tehke sellest komponent, võimalusel võite ka lisada propse sinna endal vabal valikul 🙂 Võite uurida ka, kui teil listis mitu elementi, siis kuidas võiks kasutada .map() funktsiooni, et kuvada paremini 🙂 Kuvage ka `App.js` -is oma komponent enne kolme `<Maths />` komponenti
 * Luua enda vabal valikul uus komponent, mille funktsionaals määrake ise, aga peab kasutama `useState` -i. Uus komponent võtab vastu vähemalt 4 propsi ning kasutage kindlasti react arrow funktsiooni parameetrites object decontructionit, et vastu võtta propsid - kui miski on arusaamatu, küsige üle 🙂 Kuvage ka `App.js`-is oma komponent enne kolme `<Maths />` komponenti
 
 **👉 Tähtaeg 27.09.2023**
