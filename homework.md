@@ -2,6 +2,52 @@
 
 ## Tunnis läbitud teemad
 
+* Jõudsime teemani, mis tähendab `SPA` (Single page application)
+* Paigaldasime meie `CRA` projekti `MUI` (https://mui.com/)
+* Kordasime veidi `CSS`-i üle kuidas ekraani keskele panna elemente.
+* `Ternary operator` ehk kuidas Reactis kuvada vastavalt `boolean` väärtustele komponente
+* Tekitasime komponente, et ühele anda edasi `propsidena` `useState` boolean väärtust ja teisele komponendile funktsiooni, et muuta boolean väärtust
+* Tegime `form`i, tutvusime, kuidas vältida lehe reloadimist Reactis, mida meil ei ole vaja
+* Kordasime üle eelmise tunni, et miks `setState(count + 1)` ei ole hea mõte kasutada ja miks kutsuda `setState(previousState => previousState + 1)` võimaldab ennetada anomaaliaid, kui tekivad `async` actionid
+* Tutvusime kontseptsiooniga nagu `prop drilling` ja miks see võib olla väga ebaefektiivne viis liigutada andmeid komponentide vahel
+* Tutvsuime `createContexti` ja `useContext`-ga ja kuidas läbi `context provider`i on võimalik kõikidele alamkomponentidele edasi võimaldada state-i jagamist
+* Tutvusime `API` mõistega ja mis see tegelikult tähendab
+* Tutvusime [JSONPlaceholder](https://jsonplaceholder.typicode.com/)-iga ja tegime ühe näite selle põhjal
+* Kasutasime ka `.map()` funktsiooni JSONPlaceholderist andmete kuvamisel
+* Samuti lõime dünaamilisemalt `Maths` komponendis nuppude loomise
+
+Minu CRA projekti näide asub: https://github.com/rakenduste-programmeerimine-2023/ideal-potato/
+
+27-09-2023 tunni tehtud muudatused on näha siin: https://github.com/rakenduste-programmeerimine-2023/lessons/blob/main/27-09-2023/README.md
+
+3 erinevat committi on erineval ajal tehtud, et saate sammudena näha 🙂
+
+
+## Kodutöö
+
+### Luua endale App.js -i MUI-ga ennast ja enda huvisid tutvustav leht, kus oleksid:
+* `App Bar` mingisuguse menüüga, mis ei pea kuhugi veel viima
+* Tutvuda ja kasutada `Layout` komponentidega nagu `Box`, `Grid v2` 
+* Teie nimi (seal kasutada `Typography` komponenti) 
+* Huvide kuvamiseks kasutada dünaamiliselt `.map()` funktsiooni ja kuvada list-elemendid (`List` komponent näiteks)
+* Vorm (võib olla kontakteerumise/tagasiside vorm), kus nupule vajutades `console.log`-iks välja inputide fieldid nimed ja väärtused (eelmise tunni teema ja `TextField` komponent, ja võite lisada ka `field validation`i mingisuguse)
+* Ja ka `call to action` nupp (`Button`)
+
+Luua ka eraldi komponent, millega fetchime [JSONPlaceholder](https://jsonplaceholder.typicode.com/) -ist andmeid, kuna JSONPlaceholder kasutab JSON Server -it, siis täpsem dokumentatsioon asub siin: https://github.com/typicode/json-server
+* Genereerida 2 suvalist numbrit (1-100) ja pärida need 2 postitust, salvestada useState-iga data ja kuvada
+* Samuti pärida 2 suvaliselt valitud ja kuvada kommentaarid õige postituse all 🙂
+
+Neile, kellel soov rohkem omandada, siis:
+* Kasutada createContext ja useState App tasandil
+* Kasutada context provider-it, et wrappida kõik alamkomponendid ja anda edasi value-na setState
+* Fetchimise komponendis kasutada useEffectiga ja kutsuda välja setState, et app tasandil uueneks state ja siis sama komponent saaks läbi useContexti kuvada globaalsesse contexti salvestatud andmeid (vastandlikult siis mitte kohalikku state-i, vaid kuhugi, kuhu oleks kõikidel App alamkomponentidel vajadusel juurdepääs)
+
+**👉 Tähtaeg 04.10.2023**
+
+# 20.09.2022
+
+## Tunnis läbitud teemad
+
 Alustuseks lõime uue repo enda Githubis Reacti jaoks ilma README failita ja siis lõime CRA-ga eraldi folderisse (mitte meie rakenduste programmeerimise alla). Pärast määrasime CRA projekti kaustas remote origin urli ja pushisime üles kõik, et oleks näha teie repos kõiki CRA faile 🙂
 
 Pärast seda installisime `dev-dependencina` `gh-pages`, et võimaldada Reacti failide deploymist ja kasutada `Github Pages` funktsionaalsust, et kuvada builditud versiooni meie äpist. Info package.json täiendamiseks on siin: https://github.com/gitname/react-gh-pages
