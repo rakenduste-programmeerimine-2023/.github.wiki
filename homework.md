@@ -1,4 +1,4 @@
-# 20.09.2022
+# 27.09.2022
 
 ## Tunnis läbitud teemad
 
