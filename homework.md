@@ -35,7 +35,7 @@ Luua endale App.js -i MUI-ga ennast ja enda huvisid tutvustav leht, kus oleksid:
 
 Luua ka eraldi komponent, millega fetchime [JSONPlaceholder](https://jsonplaceholder.typicode.com/) -ist andmeid, kuna JSONPlaceholder kasutab JSON Server -it, siis täpsem dokumentatsioon asub siin: https://github.com/typicode/json-server
 * Genereerida 2 suvalist numbrit (1-100) ja pärida need 2 postitust, salvestada useState-iga data ja kuvada
-* Samuti pärida 2 suvaliselt valitud ja kuvada kommentaarid õige postituse all 🙂
+* Samuti pärida 2 suvaliselt valitud postituse kommentaare ja kuvada kommentaarid õige postituse all 🙂
 
 Neile, kellel soov rohkem omandada, siis:
 * Kasutada createContext ja useState App tasandil
