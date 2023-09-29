@@ -1,4 +1,4 @@
-# 27.09.2022
+# ☀️ 27.09.2022
 
 ## Tunnis läbitud teemad
 
@@ -25,7 +25,7 @@ Minu CRA projekti näide asub: https://github.com/rakenduste-programmeerimine-20
 
 ## Kodutöö
 
-### Luua endale App.js -i MUI-ga ennast ja enda huvisid tutvustav leht, kus oleksid:
+Luua endale App.js -i MUI-ga ennast ja enda huvisid tutvustav leht, kus oleksid:
 * `App Bar` mingisuguse menüüga, mis ei pea kuhugi veel viima
 * Tutvuda ja kasutada `Layout` komponentidega nagu `Box`, `Grid v2` 
 * Teie nimi (seal kasutada `Typography` komponenti) 
@@ -44,7 +44,7 @@ Neile, kellel soov rohkem omandada, siis:
 
 **👉 Tähtaeg 04.10.2023**
 
-# 20.09.2022
+# ☀️ 20.09.2022
 
 ## Tunnis läbitud teemad
 
@@ -118,7 +118,7 @@ CRA loodud projektiga:
 **👉 Tähtaeg 27.09.2023**
 
 
-# 13.09.2022
+# ☀️ 13.09.2022
 
 ## Tunnis läbitud teemad
 
@@ -149,7 +149,7 @@ Funktsionaalsuseid nendel asjadel ei ole vaja, pigem HTML-i meeldetuletus 🙂
 
 **👉 Tähtaeg 20.09.2023**
 
-# 06.09.2022
+# ☀️ 06.09.2022
 
 ## Tunnis läbitud teemad
 
@@ -163,7 +163,7 @@ Kodutööd on enda jaoks, mina ei kontrolli neid, vaja teha õigeks kuupäevaks.
 
 Tähtis info, et `01.11.2023` on vaja projekt esitada, info tuleb https://github.com/rakenduste-programmeerimine-2023 esilehele jooksvalt. Kui projekti `Discordis` ei esita, siis on juba aine läbi kukutud selleks ajaks. Praegu pole väga tähtis, praegu pigem keskenduda õppimisele.
 
-### Installida arvutisse vaja:
+Installida arvutisse vaja:
 * Git
 * VSCode
 * Node
