@@ -23,7 +23,7 @@ Minu CRA projekti näide asub: https://github.com/rakenduste-programmeerimine-20
 3 erinevat committi on erineval ajal tehtud, et saate sammudena näha 🙂
 
 
-## 👉 Kodutöö
+## 🏠 Kodutöö
 
 Luua endale App.js -i MUI-ga ennast ja enda huvisid tutvustav leht, kus oleksid:
 * `App Bar` mingisuguse menüüga, mis ei pea kuhugi veel viima
@@ -38,9 +38,9 @@ Luua ka eraldi komponent, millega fetchime [JSONPlaceholder](https://jsonplaceho
 * Samuti pärida 2 suvaliselt valitud postituse kommentaare ja kuvada kommentaarid õige postituse all 🙂
 
 Neile, kellel soov rohkem omandada, siis:
-* Kasutada createContext ja useState App tasandil
-* Kasutada context provider-it, et wrappida kõik alamkomponendid ja anda edasi value-na setState
-* Fetchimise komponendis kasutada useEffectiga ja kutsuda välja setState, et app tasandil uueneks state ja siis sama komponent saaks läbi useContexti kuvada globaalsesse contexti salvestatud andmeid (vastandlikult siis mitte kohalikku state-i, vaid kuhugi, kuhu oleks kõikidel App alamkomponentidel vajadusel juurdepääs)
+* Kasutada `createContext` ja `useState` `App` tasandil
+* Kasutada `context provider`-it, et wrappida kõik alamkomponendid ja anda edasi value-na setState
+* Fetchimise komponendis kasutada `useEffect`iga ja kutsuda välja `setState`, et app tasandil uueneks state ja siis sama komponent saaks läbi `useContext`i kuvada globaalsesse contexti salvestatud andmeid (vastandlikult siis mitte kohalikku state-i, vaid kuhugi, kuhu oleks kõikidel App alamkomponentidel vajadusel juurdepääs)
 
 **👉 Tähtaeg 04.10.2023**
 
@@ -98,7 +98,7 @@ Minu CRA projekti näide asub: https://github.com/rakenduste-programmeerimine-20
 20-09-2023 tunni tehtud muudatused on näha siin: https://github.com/rakenduste-programmeerimine-2023/ideal-potato/commit/e719827e43b7199d35557201545d37c9c66bac54
 
 
-## 👉 Kodutöö
+## 🏠 Kodutöö
 * Kui te olete eelmise tundide asju vahele jätnud või ei ole järgi jõudnud tunnis läbitud asjadega ja kodutöödega, siis soovitan soojalt järgmiseks korraks kõik ära teha. Kui tunnis tekivad küsimused, mida me juba oleme läbinud kas tunnis või on olnud ülesanne kodutööna ära teha, siis see jääb teie vastutusele ise järgi jõuda. Iga tund ma eeldan, et olete kõik seni ära teinud ja kõik on arusaadav, kui ei ole arusaadav võite alati `Discord`is `#homework` kanalil üle küsida 🙂
 
 * Kellel ei ole korda tehtud kaustad oma rakenduste programmeerimise kaustas, siis olge head ja tehke seda kohe 🙂
@@ -128,7 +128,7 @@ Tutvusime [Create React App-iga](https://create-react-app.dev/) ja tekitasime en
 
 Seejärel selgitasin, miks on vaja kõiki neid faile ja tutvusime `package.json` vajalikkusega. Tunni lõpus sai ka käivitatud scriptist (saab vaadata `README.md`-st õpetust) ja sai näidatud hot reloadi, kuidas automaatselt leht uueneb, kui muudatusi teha.
 
-## 👉 Kodutöö
+## 🏠 Kodutöö
 
 1. Tutvuda uuesti tunni ajal omandatud ülesannetega ja koduste tööde kaustas võib teha sama `basics.js`, kus proovite läbi funktsioonid, arrow funktsioonid, shorthand arrow funktsioonid, string literals, object literals, spread syntax, map/filter + proovige läbi ka reduce funktsioon. 
 
@@ -186,7 +186,7 @@ git push
 Kellel sellega tekkis probleeme, siis https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls
 macOSiga sain lahendatud installides endale https://github.com/git-ecosystem/git-credential-manager/blob/release/docs/install.md
 
-## 👉 Kodutöö
+## 🏠 Kodutöö
 
 1. Kindlasti proovivge üle ja lahendage võimalikud probleemid Githubiga
 2. Enne järgmist muudatuse tegemist kirjutage `git pull`, et tõmmata alla kõik võimalikud muudatused, mis võisid vahepeal toimuda
