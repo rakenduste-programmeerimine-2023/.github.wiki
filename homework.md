@@ -1,4 +1,100 @@
-# ☀️ 27.09.2022
+# ☀️ 04.10.2023
+
+## Tunnis läbitud teemad
+
+Tegime frontendiga tööd
+* Tutvusime minu lihtsa veebilehe MUI variandina, mis jäi eelmine kord kodutööna teha (siin on näha muudatused, mida tegin ja kuidas sisu ümber tõstsin: [commit](https://github.com/rakenduste-programmeerimine-2023/ideal-potato/commit/1f600b303c5bf6fc6e3788d2ab8118fdc7d39671))
+* Tutvusime, miks `useEffect`iga on vaja returniga eemaldada võimalikud `eventListenerid` ja `subscriptionid`
+* Tutvusime, et kuidas töötavad komponentidel `children renderdaime`, et kui tahta `<></>` tagide vahepeal paigaldada teisi komponente
+* Tutvusime `conditional renderinguga` ja `truth tabeliga` (&&)
+* Paigaldasime [`react-router-dom`](https://reactrouter.com/en/main) 'i CRA projekti ja oli vaja teha lihtne routing kasutades JSX-i (link: https://reactrouter.com/en/main/start/tutorial#jsx-routes). Kindlasti tutvuda dokumentatsiooniga ja vaja kasutada ka `<Outlet />` komponenti, mida on vaja importida oma root elementi 🙂
+
+PS‼️ Kui te jooksustate frontendi `npm run start`, siis te tõenoliselt võite saada `404` errori pärast `react-router-dom` -i paigaldamist, see on lihtsalt sellepärast, et kui browseris avaneb link `localhost:3000`, siis ta läheb kohe `localhost:3000/projektinimi`, aga seda route-i pole olemas, ehk kustutage projektinimi ära sealt ja las olla lihtsalt localhost:3000 - siis peaks töötama 🙂
+
+Tegime backendiga tööd
+* Tekitasime uue folderi nimega näiteks `backend`
+* Kasutasime käsku `npm init -y` ehk alustasime oma projekti loomist `package.json` loomisega
+* Installisime `express` package (https://www.npmjs.com/package/express), mida hakkame kasutama backendina
+* Copy-pastesime `Hello World` näite aadressilt https://expressjs.com/en/starter/hello-world.html. Tegime ka paar muudatust seal pordi osas, kuna muidu meie frontendi ja backendi port oleks sama. 
+* Kirjutasime package.json faili uue scripti juurde ja nägi välja nii:
+```js
+"scripts": {
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+```
+* Kirjutasime `backend` kaustas olles `npm run dev` ja siis saab minna aadressile `localhost:port` ja peaks saama oma `Hello World` näite teksti
+* Installisime [Postmani](https://www.postman.com/), millega saame hakata proovida backendi APIsid ja mitte läbi browseri
+* Installisime `nodemon` package (https://github.com/remy/nodemon) hetkel tavalise dependencina, pärast saame ümber installida devDependecina, kui saame aru, et miks 🙂
+* Kirjutasime `package.json` -is dev scripti ümber nüüd mitte `node index.js` vaid `nodemon index.js`
+```js
+"scripts": {
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+```
+* Tutvusime, mis on meie endpointide `request` ja `response` ja mida saab teha näiteks `request.body` ja `request.params` -itega, samuti kasutasime url riba parameetreid ja lugesime neid ning saatsime tagasi kliendile
+* Tutvusime, mis on middleware ja milleks seda kasutada (näiteks authentication)
+* Tutvusime, mis tähendab `CRUD` (`create`, `read`, `update`, `delete`)
+* Kui teha päring `localhost:port/cats` `get`-i, siis peaks saama errori `"Noup"` - leidsime üles, miks see tekkis, samuti leidsime lahenduse, et oli vaja Postmaniga saata kaasa `Body` > `Raw` > valida `Text` asemel `JSON` ja sisestada minimaalselt JSON sisu:
+```js
+{
+    "name": "Omanimi"
+}
+```
+* Tekitasime kasside näite `controllers/cats.controller.js`, `routes/cats.routes.js`, (pärast tundi refactordasin) `middlewares/cats.middlewares.js` ehk tõstsin middlewared routes-i seest välja ja panin eraldi, et routes fail hooliks ainult routesitest
+* Muutsin ka semantilist tähendust `cat > cats`, kuna meil on pidevalt mitmete kassidega tegu
+* Kirjutasime loogika `cats/controller.js` -i, et kuidagi võimaldada andmetega mängimist, hetkel andmebaasi asemel on meil lihtsalt massiiv, mis nullib igakord ära, kui server restarditakse
+
+Minu CRA projekti näide asub: https://github.com/rakenduste-programmeerimine-2023/ideal-potato/
+
+## 🏠 Kodutöö
+
+Alustuseks teha refactordus ja liigutada sisu
+* Luua enda projekti kaustas (mul `ideal-potato`) uus folder `frontend` ning liigutada sinna kõik kaustas olevad failid väljaarvatud peidetud `.git` kaust
+* Liigutada oma backend kaust samuti enda `ideal-potato` kausta
+* Projekti kaustas teha samuti `npm init -y` ja lisada `.gitignore` fail ka peakausta, kus sees oleks vähemalt `/node_modules`
+* Kindlasti vaadata, et teil `frontend` ja `backend` kaustas oleksid ka oma `.gitignore` `/node_modules` sisuga
+* Lisada backend kausta samuti `.prettierrc` fail sama sisuga, mis `frontend` kaustas
+* Projekti kaustas installida [concurrently](https://www.npmjs.com/package/concurrently) käsuga `npm i -D concurrently`
+* Projekti kausta package.json -isse lisada scriptid:
+```js
+  "scripts": {
+    "frontend": "cd frontend && npm run start",
+    "backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run frontend\" \"npm run backend\"",
+```
+* Nüüd saate projekti peamisest kaustast kävitida kas `npm run frontend`, `npm run backend` või mõlemad korraga `npm run dev`
+* VSCode-is vaadake, et teil oleks mõistlik number faile jälgitud nt alla 80, kui teil on seal mingi mingisugune üle 200 või 10K, siis tähendab, et kusagil ei ole arvestatud `.gitignore` faili ja tahab laadida ka üles `/node_modules` kausta, mida me ei lae GitHubi üles 🙂
+
+Lõpuks peaks siis teie github.com/kasutaja/projektinimi kaust välja nägema sarnaselt nagu minul https://github.com/rakenduste-programmeerimine-2023/ideal-potato, kus on kohe näha siis põhikaust + backend kaust + frontend kaust
+
+Järgmiseks
+* Tutvuda iseseisvalt, mis vahe on `require` ja `import from` (kuna meie frontend ja backend import/exportid on veidi erinevad, siis küsimus - miks?)
+* Lõpetada `controllers/cats.controller.js` update ja delete. Update loogikana võite kasutada, et kui leiab vaste, et siis lisab näiteks ühe * nime lõppu.
+
+Järgmiseks
+* Luua todo kohta controller ja kõik CRUD routid, middleware ei pea lisama. 
+
+Todo oleks samuti massiiv nagu catsides on, aga mitte stringi kujul, vaid objekt näiteks: 
+```js
+{ id: "9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d", title: "Bring milk", priority: 0, created: Date.now(), updated: null, deleted: false }
+```
+
+* `id` genereerimiseks kasutada [uuid](https://www.npmjs.com/package/uuid) packaget (universal(ly) unique identifier), et ei peaks ise käsitsi neid looma 🙂
+* `title` oleks stringi kujul
+* `priority` saate ise välja mõelda, hetkel mul oleks 0 oleks kõige vähem tähtsam ja numbrid suureneksid vastavalt vajadusele
+* `created` looksime todo luues timestampi praegusest hetkest, tuleb näiteks kujul: `1696588906169` - miks oleks hea lisada näiteks timestamp ja mitte näiteks `new Date().toString()`, mis annaks "Fri Oct 06 2023 13:44:11 GMT+0300 (Eastern European Summer Time)" või isegi `new Date()`, mis tagastaks `Date objekti?`
+* `updated` oleks defaultina null, et kui hakata pärast tegema put/update endpointi, siis seda saab fieldi saab uuendada
+* `deleted` oleks defaultina false, et kui kustutame mingit TODO-d, et siis tegelikult ta ei kustuks, vaid lihtsalt otsustame näiteks get endpointina välja filtreerida kõik todo-d, mille deleted on true. Ehk "andmebaasi" otsekui jäävad kõik kirjed alati alles, lihtsalt muudame flagi true/false vahel. See võimaldab hiljem ka taastada andmeid paremini vajadusel ning hiljem võime lisada ka admin dashboardi kõikide andmete kuvamiseks frontendi.
+
+* Postman-iga vaadake ja proovige teha kõik `CRUD` tegemised läbi 
+
+* Kui see kõik on lihtne ja tehtav juba, siis võite ka frontendiga juba hakata testima, et luua eraldi kasside ja todo page-id ja komponendid, et kuvada andmeid, nendega manipuleerida läbi frontendi
+
+**👉 Tähtaeg 11.10.2023**
+
+# ☀️ 27.09.2023
 
 ## Tunnis läbitud teemad
 
@@ -44,7 +140,7 @@ Neile, kellel soov rohkem omandada, siis:
 
 **👉 Tähtaeg 04.10.2023**
 
-# ☀️ 20.09.2022
+# ☀️ 20.09.2023
 
 ## Tunnis läbitud teemad
 
@@ -118,7 +214,7 @@ CRA loodud projektiga:
 **👉 Tähtaeg 27.09.2023**
 
 
-# ☀️ 13.09.2022
+# ☀️ 13.09.2023
 
 ## Tunnis läbitud teemad
 
@@ -149,7 +245,7 @@ Funktsionaalsuseid nendel asjadel ei ole vaja, pigem HTML-i meeldetuletus 🙂
 
 **👉 Tähtaeg 20.09.2023**
 
-# ☀️ 06.09.2022
+# ☀️ 06.09.2023
 
 ## Tunnis läbitud teemad
 
