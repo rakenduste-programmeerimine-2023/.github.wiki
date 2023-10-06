@@ -78,13 +78,20 @@ Järgmiseks
 
 Todo oleks samuti massiiv nagu catsides on, aga mitte stringi kujul, vaid objekt näiteks: 
 ```js
-{ id: "9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d", title: "Bring milk", priority: 0, created: Date.now(), updated: null, deleted: false }
+{ 
+  id: "9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d",
+  title: "Bring milk",
+  priority: 0,
+  created: 1696588906169,
+  updated: null,
+  deleted: false 
+}
 ```
 
 * `id` genereerimiseks kasutada [uuid](https://www.npmjs.com/package/uuid) packaget (universal(ly) unique identifier), et ei peaks ise käsitsi neid looma 🙂
 * `title` oleks stringi kujul
 * `priority` saate ise välja mõelda, hetkel mul oleks 0 oleks kõige vähem tähtsam ja numbrid suureneksid vastavalt vajadusele
-* `created` looksime todo luues timestampi praegusest hetkest, tuleb näiteks kujul: `1696588906169` - miks oleks hea lisada näiteks timestamp ja mitte näiteks `new Date().toString()`, mis annaks "Fri Oct 06 2023 13:44:11 GMT+0300 (Eastern European Summer Time)" või isegi `new Date()`, mis tagastaks `Date objekti?`
+* `created` looksime todo luues timestampi praegusest hetkest kasutades `Date.now()`, tuleb näiteks kujul: `1696588906169` - miks oleks hea lisada näiteks timestamp ja mitte näiteks `new Date().toString()`, mis annaks "Fri Oct 06 2023 13:44:11 GMT+0300 (Eastern European Summer Time)" või isegi `new Date()`, mis tagastaks `Date objekti?`
 * `updated` oleks defaultina null, et kui hakata pärast tegema put/update endpointi, siis seda saab fieldi saab uuendada
 * `deleted` oleks defaultina false, et kui kustutame mingit TODO-d, et siis tegelikult ta ei kustuks, vaid lihtsalt otsustame näiteks get endpointina välja filtreerida kõik todo-d, mille deleted on true. Ehk "andmebaasi" otsekui jäävad kõik kirjed alati alles, lihtsalt muudame flagi true/false vahel. See võimaldab hiljem ka taastada andmeid paremini vajadusel ning hiljem võime lisada ka admin dashboardi kõikide andmete kuvamiseks frontendi.
 
