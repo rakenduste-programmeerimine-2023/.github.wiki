@@ -99,7 +99,7 @@ Todo oleks samuti massiiv nagu catsides on, aga mitte stringi kujul, vaid objekt
 
 * Kui see kõik on lihtne ja tehtav juba, siis võite ka frontendiga juba hakata testima, et luua eraldi kasside ja todo page-id ja komponendid, et kuvada andmeid, nendega manipuleerida läbi frontendi
 
-**Lisatud 07.10.2023 21:30**
+⭐️ **Lisatud 07.10.2023 21:30** ⭐️
 * Kui tekitada `post endpoint`, siis uue todo loomiseks oleks vaja `body` -ga kaasa saata `JSON` kujul:
 ```js
 {
