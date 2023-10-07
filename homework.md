@@ -99,6 +99,19 @@ Todo oleks samuti massiiv nagu catsides on, aga mitte stringi kujul, vaid objekt
 
 * Kui see kõik on lihtne ja tehtav juba, siis võite ka frontendiga juba hakata testima, et luua eraldi kasside ja todo page-id ja komponendid, et kuvada andmeid, nendega manipuleerida läbi frontendi
 
+**Lisatud 07.10.2023 21:30**
+* Kui tekitada `post endpoint`, siis uue todo loomiseks oleks vaja `body` -ga kaasa saata `JSON` kujul:
+```js
+{
+  "title": "Uus todo pealkiri",
+  "priority": 0
+}
+```
+See tähendab, et kliendi poolt tuleb ainult `title` ja `priority`, serveri poolt ise lisate `id`, `created`, `updated`, `deleted` väljad sellele objektile, mis salvestub massiivi 🙂
+* `get` endpointiga lihtsalt vaja kuvada kõiki todo elemente, mille deleted on false. Ideaalis oleks vaja ka deleted väli peita, aga see pole praegu tähtis 🙂
+* `put/update` endpointiga oleks vaja `body`-ga kaasa saata `id`, `title`, `priority` ehk backendis leiate `id` abil massiivist todo üles, kui leitud, siis uuendada `title` ja `priority`, `created` jääks samaks, `updated` uuendada backendis, `deleted` jääks samaks
+* `delete endpointiga` oleks vaja `body`-ga kaasa saata `id`, ehk backendis leiate `id` abil massiivist todo üles ja siis muudate backendis `deleted` `true`-ks, ja siis saate ka vaadata, et `get`-iga enam seda todo-d ei tohiks tulla
+
 **👉 Tähtaeg 11.10.2023**
 
 # ☀️ 27.09.2023
