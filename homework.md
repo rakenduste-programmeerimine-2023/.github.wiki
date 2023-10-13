@@ -32,6 +32,11 @@ PS! Võimalik, et siin tekib probleem client ja server komponentidega, abi saab 
 
 Lõpuks siis peaks olema kogu teie Next.js layout MUI-ga tehtud, implementeerida enda varem tehtud navigatsioon/app bar (endiselt võimalik probleem tekib server ja klient komponentidega, tutvuda Next.js dokumentatsioonis sellega ja otsida selle kohta) ja aadressil localhost:3000/todo peaks saama sisse loginud kasutaja siis näha kõiki enda todo-sid ja ka lisada juurde todo-sid 🙂
 
+Kindlasti tutvuda ka https://github.com/rakenduste-programmeerimine-2023
+
+* https://github.com/rakenduste-programmeerimine-2023#projekti-jaoks-pakun-v%C3%A4lja-l%C3%A4htuda-minu-mantrast-code-what-you-love-so-you-will-love-to-code
+* https://github.com/rakenduste-programmeerimine-2023#1-november-on-deadline-projekti-idee-ja-informatsiooni-esitamiseks
+
 Kellel see liiga kiiresti valmis, siis tekitada võimalus ka muuta ja kustutada todo-sid. Nendele operatsioonidele vastavalt on vaja lisada ka juurde RLS policy-d todo tabelis 🙂
 
 
