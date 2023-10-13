@@ -1,3 +1,42 @@
+# ☀️ 11.10.2023
+
+## Tunnis läbitud teemad
+
+Alustasime Next JS ja Supabase-i üles seadmist ja ühendamist.
+1. https://vercel.com/ => `Templates` => `Framework` `Next.js` ja `Database` `Supabase` => `Supabase Starter` => `Deploy`
+2. Valida uus projektinimi ja teha ka Supabase integration ära ning panna sama projektinimi ka Supabase-is, location võib olla Saksamaa Central Europe ja võib alustada projekti seed data-ga (linnuke peaks juba olemas olema)
+3. Kõik tehtud, siis minna repositooriumisse ja kloonida repo endale arvutisse kasutades vajutades repos `<> Code` rohelist nuppu ja valides sealt `GitHub CLI` lingi. Selleks, et saada `gh` käski kasutada on vaja installida endale https://cli.github.com/
+4. Pärast edukalt kloonimist minna projekti kausta (kus on `package.json`) ja kirjutada `npm install` (või `npm i`), mis installib meile `node_modules` kausta
+5. Pärast seda vaadata main kataloogis `README` faili ja täita instruktsioone pealkirja alt `Clone and run locally` alates 4. punktist, kus on vaja renameda .env fail
+6. Võib jooksutada `npm run dev` ja peaks minema ilusasti tööle
+7. Paigaldada MUI https://mui.com/material-ui/getting-started/installation/ ja tutvuda https://mui.com/material-ui/guides/next-js-app-router/ lehega, kuidas teha setup. Põhimõtteliselt on vaja endale `components` kausta lisada ThemeRegistry kaust koos 3 seda sisaldava failiga (https://github.com/mui/material-ui/tree/master/examples/material-ui-nextjs-ts/src/components).
+8. Siis on vaja `app/layout.tsx` `<body>` sisse wrappida kogu sisu `<ThemeRegistry> ... </ThemeRegistry>` -ga
+9. Tutvuda https://nextjs.org/docs dokumentatsiooniga, et mida tähendavad failid, kuidas routing töötab, mis on server komponendid, kuidas teha vahet klient komponentidega, mis on cache ja kuidas see Next.js-is töötab. 
+10. Tutvuda https://supabase.com/ > `Dashboard` > `projektinimi` > `Table Editor` > `New table` võimalustega, tutvuda, mis on `RLS`.
+11. Minna `Tabel Editor` > `todos tabel` > ja paremalt `<> API` ja tutvuda erinevate võimalustega interactida tabeliga
+12. `app/globals.css` faili sisu ära kustutada ja ka `layout.tsx` eemaldada `main`-i className-id ning asendada enda MUI layoutiga Reactist ehk lisada navigatsioon enda varem tehtust
+PS! Võimalik, et siin tekib probleem client ja server komponentidega, abi saab Next.js dokumentatsioonist
+13. Liigutada `app/page.tsx`-st loogika, millega saadakse `user` ja kuvatakse kas welcome või Login nuppu ja integreerida see enda headerisse/appBari
+14. Edaspidi te võite kasutada Tailwind CSSi, aga praegu main setupi teeme MUI-ga, Tailwindi võite kasutada kõrvalisena õppimiseks soovi korral. Samuti jätame TypeScripti projekti, kui tahate õppida, aga võite samas uued komponendid ja vajalikud failid teha *.js/*.jsx lõpuga
+15. Eemaldada `_examples`-i kaustast alakriips ja siis saate minna aadressile `localhost:3000/examples/server-component` ja peaks näitama tühja massiivi
+16. Registreeruda enda `localhost:3000` ja peaksite saama sisse logida ning minna uuesti server-component aadressile ja seal peaks olema 3 todod näha JS objektidena.
+
+
+## 🏠 Kodutöö
+
+1. Tutvuda dokumentatsioonidega ja teha enda Next.js disain MUI komponentidega ehk lisada ka oma varem tehtud header ja appBar
+2. Vaadake, et saate ka userit kuvada enda appbaril ja mitte logituna siis Login nuppu MUI disainiga. 
+3. Samuti muuta `app/login/page.tsx` komponenti ja värskendada seda MUI elementidega.
+4. Tutvuda `examples/server-component`-iga ja luua eraldi path `localhost:3000/todo`, mis kuvaks kõiki todo-sid.
+5. Luua võimalused lisada todo-sid juurde ehk oleks eraldi leht või näiteks todode kuvamise all, mis avaks formi, läbi mille saab juurde lisada todo-sid
+
+Lõpuks siis peaks olema kogu teie Next.js layout MUI-ga tehtud, implementeerida enda varem tehtud navigatsioon/app bar (endiselt võimalik probleem tekib server ja klient komponentidega, tutvuda Next.js dokumentatsioonis sellega ja otsida selle kohta) ja aadressil localhost:3000/todo peaks saama sisse loginud kasutaja siis näha kõiki enda todo-sid ja ka lisada juurde todo-sid 🙂
+
+Kellel see liiga kiiresti valmis, siis tekitada võimalus ka muuta ja kustutada todo-sid. Nendele operatsioonidele vastavalt on vaja lisada ka juurde RLS policy-d todo tabelis 🙂
+
+
+**👉 Tähtaeg 18.10.2023**
+
 # ☀️ 04.10.2023
 
 ## Tunnis läbitud teemad
