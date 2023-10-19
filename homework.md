@@ -1,3 +1,27 @@
+# ☀️ 18.10.2023
+
+## Tunnis läbitud teemad
+
+* Rääkisime projekti minimaalsetest nõuetest: https://github.com/rakenduste-programmeerimine-2023/.github/blob/main/profile/README.md#projekti-minimaalsed-n%C3%B5uded
+* Tutvusime projekti vajalike etappidega step by step
+* Tutvusime erinevate projekti ideede esitlustega eelmisest aastast
+* Saime `Prettier`-i tööle erinevate `*.jsx`, `*.tsx` failidega (tuleb olla failis ja valida `Format Document` ja sealt valida faililaiendi jaoks `default formatter` ja `Prettier`). `PS❕` Võib tekkida `eslint`i ja `prettier`i vahel konflikt, ehk paigaldada ka https://nextjs.org/docs/app/building-your-application/configuring/eslint#prettier
+* Käisime läbi näite, kuidas luua `feature branch` `main`i põhjal, kuidas commitida (mis commit message convention, see kirjas ka https://github.com/rakenduste-programmeerimine-2023/.github/blob/main/profile/README.md#kuidas-commitida) ja kuidas teha `pull request`i ja seda vastu võtta. Feature branch stiil, mis meeldis: https://dev.to/varbsan/a-simplified-convention-for-naming-branches-and-commits-in-git-il4 ehk `feature/issue-42/create-new-button-component`
+* Samuti näitasin kuidas luua `projekt backlog`, `milestone`-e (sprintide põhjal), kuidas luua issuesid, kuidas saada neid automaatselt sulgeda kui lisada committi ja PR bodysse `closes #number`
+* Samuti mis teha, kui ei jõua valmis sprindi jooksul taskidega => liiguvad taskd järgmisesse sprinti
+
+## 🏠 Kodutöö
+
+* Tuvuda mis vahe on `Merge`, `Squash and merge` ja `Rebase and merge` ja miks me kasutame projektis Rebase and merge - https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges
+
+* Luua `1 external API call` ja fetchida andmeid ning kuvada oma lehel - otsida free API calls, kindlasti selle eest maksma ei pea. Võivad olla mingisuguste naljade API end point. Leiate siit ka näiteid https://api-ninjas.com/ või https://rapidapi.com 🙂
+* Luua `uus tabel` `Supabase`-i ükskõik, mis teemal, kus oleks `vähemalt 5 välja` `k.a. user id` ja muud väljad võivad olla erinevad (string, number, boolean)
+* Luua ka `RLS` tabelile `Supabase`-is, kus ainult sisse logitud kasutaja saab accessi
+* Luua kõik `4 CRUD`i meetodit frontendist tabeliga interactimisel - lugemine, kirjutamine, muutmine ja kustutamine 🙂
+
+**👉 Tähtaeg 01.11.2023**
+
+
 # ☀️ 11.10.2023
 
 ## Tunnis läbitud teemad
